@@ -18,7 +18,7 @@
 <p align="center">
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-topology">Topology</a> ·
-  <a href="#-what-was-configured">Configuration</a> ·
+  <a href="#%EF%B8%8F-what-was-configured">Configuration</a> ·
   <a href="#-how-to-verify-it">Verification</a> ·
   <a href="#-repository-structure">Structure</a>
 </p>
