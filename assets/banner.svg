@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12395f"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/></pattern>
+    <style>.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}.chip{fill:#ffffff;fill-opacity:.08;stroke:#7cc4ff;stroke-opacity:.45}.ct{font-family:Consolas,'Courier New',monospace;font-size:12px;fill:#cfe8ff}.line{stroke:#7cc4ff;stroke-opacity:.5;stroke-width:1.5;fill:none}</style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/><rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <g transform="translate(50,0)"><rect x="0" y="92" width="6" height="96" rx="3" fill="#3fb6ff"/>
+    <text x="24" y="128" class="t" font-size="36" font-weight="700">Campus Network</text><text x="24" y="170" class="t" font-size="36" font-weight="700">Integration Lab</text>
+    <text x="24" y="208" class="t" font-size="15" fill-opacity=".75">Cisco Packet Tracer · VLANs → EtherChannel → Rapid PVST+ → OSPF → IPv6</text></g>
+  <path class="line" d="M760 50 L930 50 L1100 50"/>
+  <path class="line" d="M760 50 L820 125"/>
+  <path class="line" d="M1100 50 L1040 125"/>
+  <path class="line" d="M820 121 L1040 121"/>
+  <path class="line" d="M820 129 L1040 129"/>
+  <path class="line" d="M820 125 L930 190"/>
+  <path class="line" d="M1040 125 L930 190"/>
+  <path class="line" d="M930 190 L720 255"/>
+  <path class="line" d="M930 190 L825 255"/>
+  <path class="line" d="M930 190 L930 255"/>
+  <path class="line" d="M930 190 L1035 255"/>
+  <path class="line" d="M930 190 L1140 255"/>
+  <rect x="720" y="35" width="80" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="720.0" y="35" width="80" height="30" rx="8"/><text class="ct" x="760" y="54" text-anchor="middle">R1</text>
+  <rect x="890" y="35" width="80" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="890.0" y="35" width="80" height="30" rx="8"/><text class="ct" x="930" y="54" text-anchor="middle">R2</text>
+  <rect x="1060" y="35" width="80" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="1060.0" y="35" width="80" height="30" rx="8"/><text class="ct" x="1100" y="54" text-anchor="middle">R3</text>
+  <rect x="780" y="110" width="80" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="780.0" y="110" width="80" height="30" rx="8"/><text class="ct" x="820" y="129" text-anchor="middle">DIST1</text>
+  <rect x="1000" y="110" width="80" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="1000.0" y="110" width="80" height="30" rx="8"/><text class="ct" x="1040" y="129" text-anchor="middle">DIST2</text>
+  <rect x="890" y="175" width="80" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="890.0" y="175" width="80" height="30" rx="8"/><text class="ct" x="930" y="194" text-anchor="middle">ACC1</text>
+  <rect x="684" y="240" width="72" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="684.0" y="240" width="72" height="30" rx="8"/><text class="ct" x="720" y="259" text-anchor="middle">PC1</text>
+  <rect x="789" y="240" width="72" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="789.0" y="240" width="72" height="30" rx="8"/><text class="ct" x="825" y="259" text-anchor="middle">PC2</text>
+  <rect x="894" y="240" width="72" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="894.0" y="240" width="72" height="30" rx="8"/><text class="ct" x="930" y="259" text-anchor="middle">WLC</text>
+  <rect x="999" y="240" width="72" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="999.0" y="240" width="72" height="30" rx="8"/><text class="ct" x="1035" y="259" text-anchor="middle">AP1</text>
+  <rect x="1104" y="240" width="72" height="30" rx="8" fill="#123a60"/>
+  <rect class="chip" x="1104.0" y="240" width="72" height="30" rx="8"/><text class="ct" x="1140" y="259" text-anchor="middle">AP2</text>
+</svg>
