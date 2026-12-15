@@ -1,0 +1,72 @@
+version 12.2(37)SE1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+hostname DIST1
+no profinet
+enable secret 5 <removed>
+lldp run
+no ip domain-lookup
+spanning-tree mode rapid-pvst
+spanning-tree vlan 10 priority 24576
+interface Port-channel1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface FastEthernet0/1
+ description EtherChannel Po1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode active
+interface FastEthernet0/2
+ description EtherChannel Po1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode active
+interface FastEthernet0/3
+ description Trunk to ACC1 Fa0/3
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface FastEthernet0/4
+interface FastEthernet0/5
+interface FastEthernet0/6
+interface FastEthernet0/7
+interface FastEthernet0/8
+interface FastEthernet0/9
+interface FastEthernet0/10
+interface FastEthernet0/11
+interface FastEthernet0/12
+interface FastEthernet0/13
+interface FastEthernet0/14
+interface FastEthernet0/15
+interface FastEthernet0/16
+interface FastEthernet0/17
+interface FastEthernet0/18
+interface FastEthernet0/19
+interface FastEthernet0/20
+interface FastEthernet0/21
+interface FastEthernet0/22
+interface FastEthernet0/23
+interface FastEthernet0/24
+interface GigabitEthernet0/1
+ description Trunk to R1
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface GigabitEthernet0/2
+interface Vlan1
+ no ip address
+ shutdown
+ip classless
+ip flow-export version 9
+banner motd # Authorized access only #
+line con 0
+ password 7 <removed>
+ logging synchronous
+ login
+line aux 0
+line vty 0 4
+ password 7 <removed>
+ login
+line vty 5 15
+ password 7 <removed>
+ login
+end
